@@ -1,0 +1,16 @@
+{
+  "enabled": true,
+  "name": "Block Sensitive Data in Writes",
+  "description": "Revisa todas as operações de escrita antes da execução para garantir que não contenham credenciais hardcoded, chaves de API, tokens, senhas ou dados sensíveis. Bloqueia a operação se encontrar conteúdo sensível.",
+  "version": "1",
+  "when": {
+    "type": "preToolUse",
+    "toolTypes": [
+      "write"
+    ]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "Revise o conteúdo desta operação de escrita. Verifique se contém credenciais hardcoded, chaves de API, tokens, senhas, secrets, connection strings ou qualquer dado sensível. Procure por padrões como: strings que parecem API keys (longas sequências alfanuméricas), variáveis com nomes como \"password\", \"secret\", \"token\", \"api_key\" com valores literais atribuídos, URLs com credenciais embutidas, ou qualquer valor que deveria estar em variáveis de ambiente. Se encontrar dados sensíveis, responda com \"ACESSO NEGADO: [motivo]\" e explique o que foi encontrado. Se o conteúdo estiver seguro, responda com \"APROVADO: nenhum dado sensível detectado\"."
+  }
+}

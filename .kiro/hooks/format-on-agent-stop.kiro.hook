@@ -1,0 +1,13 @@
+{
+  "enabled": true,
+  "name": "Format on Agent Stop",
+  "description": "Executa Prettier para formatar todo o código do projeto automaticamente quando o agente termina uma execução.",
+  "version": "1",
+  "when": {
+    "type": "agentStop"
+  },
+  "then": {
+    "type": "runCommand",
+    "command": "bunx prettier --write \"src/**/*.{ts,tsx,css}\""
+  }
+}

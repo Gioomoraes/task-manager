@@ -1,0 +1,15 @@
+{
+  "enabled": true,
+  "name": "Full Code Review",
+  "description": "Realiza uma revisão de código completa do aplicativo, verificando qualidade de código, problemas de segurança e padrões de acessibilidade.",
+  "version": "1",
+  "when": {
+    "type": "userTriggered"
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "Revise este arquivo verificando qualidade de código, tratamento de erros, e padrões de acessibilidade (ARIA labels, contraste de cores, navegação por teclado)."
+  },
+  "workspaceFolderName": "projeto-ai",
+  "shortName": "full-code-review"
+}

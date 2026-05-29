@@ -1,0 +1,13 @@
+{
+  "enabled": true,
+  "name": "Inject Project Context",
+  "description": "Executa um comando shell ao enviar um prompt para injetar contexto do projeto (stack, padrões e runtime)",
+  "version": "1",
+  "when": {
+    "type": "promptSubmit"
+  },
+  "then": {
+    "type": "runCommand",
+    "command": "echo \"Contexto do Projeto: App To-Do | Frontend: React+Tailwind+TypeScript | Backend: ElysiaJS+SQLite | Runtime: Bun | Padrões: Prettier | Sempre use TypeScript strict mode\""
+  }
+}

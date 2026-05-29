@@ -1,0 +1,19 @@
+{
+  "enabled": true,
+  "name": "Type Check on Write",
+  "description": "Runs TypeScript type-checking (bunx tsc --noEmit) after any file write operation to validate no type errors were introduced.",
+  "version": "1",
+  "when": {
+    "type": "postToolUse",
+    "toolTypes": [
+      "write",
+      "USER_PROMPT"
+    ]
+  },
+  "then": {
+    "type": "runCommand",
+    "command": "C:\\Users\\giovanna\\.bun\\bin\\bun.exe x tsc --noEmit"
+  },
+  "workspaceFolderName": "projeto-ai",
+  "shortName": "typecheck-on-write"
+}
