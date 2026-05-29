@@ -18,7 +18,6 @@ A aplicação é um gerenciador de tarefas estilo Kanban com funcionalidades de 
 | **Banco de Dados** | SQLite (via `bun:sqlite`) |
 | **Linguagem** | TypeScript (strict mode) |
 | **Testes** | Bun Test + Happy DOM |
-| **Formatação** | Prettier |
 
 ## 📁 Estrutura do Projeto
 
